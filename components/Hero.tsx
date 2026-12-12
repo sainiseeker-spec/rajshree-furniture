@@ -58,7 +58,7 @@ export default function Hero() {
 
   return (
     <section ref={root} id="top" className="relative flex min-h-[100svh] flex-col overflow-hidden bg-cream pt-[84px]">
-      <h1 className="relative z-0 select-none text-center font-display text-[min(21vw,320px)] font-semibold leading-[0.82] tracking-[-0.06em] text-walnut animate-rise">
+      <h1 className="relative z-0 select-none text-center font-display text-[min(21vw,320px,32svh)] font-semibold leading-[0.82] tracking-[-0.06em] text-walnut animate-rise">
         rajshree
         <span className="sr-only"> Furniture, Jaipur</span>
       </h1>
@@ -67,7 +67,7 @@ export default function Hero() {
       <div className="relative z-10 -mt-[3vw] min-h-[330px] flex-1 [perspective:1400px]" aria-hidden="false">
         <Piece item={heroItems.farLeft} className="-left-[7vw] top-[6%] hidden h-[34%] w-[15vw] md:block" depth={14} speed={-40} rot={-5} delay={500} sizes="15vw" />
         <Piece item={heroItems.left} className="left-[3%] top-[44%] h-[40%] w-[27vw] md:left-[8%] md:top-[30%] md:h-[58%] md:w-[15vw]" depth={22} speed={-70} rot={-6} delay={350} sizes="(min-width: 768px) 15vw, 27vw" />
-        <Piece item={heroItems.center} className="left-1/2 top-[2%] aspect-[4/3] w-[76vw] -translate-x-1/2 md:w-[40vw] md:max-w-[640px]" depth={8} speed={-20} rot={0} delay={150} sizes="(min-width: 768px) 40vw, 76vw" priority spin />
+        <Piece item={heroItems.center} className="inset-x-0 mx-auto top-[2%] aspect-[4/3] w-[min(76vw,70svh)] md:w-[min(40vw,640px,58svh)]" depth={8} speed={-20} rot={0} delay={150} sizes="(min-width: 768px) 40vw, 76vw" priority spin />
         <Piece item={heroItems.right} className="right-[3%] top-[8%] h-[44%] w-[24vw] md:right-[9%] md:top-[2%] md:h-[66%] md:w-[12vw]" depth={20} speed={-60} rot={5} delay={450} sizes="(min-width: 768px) 12vw, 24vw" />
         <Piece item={heroItems.farRight} className="-right-[6vw] top-[52%] hidden h-[32%] w-[14vw] md:block" depth={12} speed={-30} rot={6} delay={600} sizes="14vw" />
       </div>
