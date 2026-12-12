@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body { @apply bg-cream font-sans text-walnut antialiased; }
+  section[id] { scroll-margin-top: 0; }
+  :focus-visible { outline: 2px solid #A63D2A; outline-offset: 3px; }
+  .rail::-webkit-scrollbar { display: none; }
+  .rail { scrollbar-width: none; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+  }
+}
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-[1500px] px-5 sm:px-8 lg:px-12; }
+  .tag { @apply text-[11px] font-medium uppercase tracking-[0.18em] text-walnut-soft; }
+  .h2 { @apply font-display text-[clamp(2.7rem,8vw,7.5rem)] font-semibold leading-[0.92] tracking-[-0.045em]; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 text-sm font-medium transition duration-300; }
+  .btn-dark { @apply bg-walnut text-white hover:bg-clay; }
+  .btn-light { @apply bg-white text-walnut hover:bg-cream-deep; }
+  .btn-clay { @apply bg-clay text-white hover:bg-walnut; }
+  .btn-outline { @apply border border-walnut/25 text-walnut hover:border-walnut hover:bg-walnut hover:text-white; }
+}
